@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(98, 216, 255);
+
+}
+
+h1 {
+    text-align: center;
+    font-family: "Bungee" ;
+    color: rgb(242, 255, 244);
+}
+
+h3 {
+    font-family: "Bungee";
+    color: rgb(0, 12, 185);
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 12, 185);
+}
+
+ol {
+    font-family: monospace;
+    color: rgb(0, 12, 185);
+    }
+
+@font-face {
+    font-family: "Bungee";
+    src: url('../fonts/Bungee/Bungee-Regular.ttf');
+}
+
+
+.texto-grande{
+    font-size: 50px;
+}
